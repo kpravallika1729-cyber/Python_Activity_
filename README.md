@@ -3,7 +3,7 @@ Section : 3
 Roll.No : 26000596 
 College : NRI University
 
-Project Details
+***Project Details***
 
 1. Case 2 Progressive Electricity Billing Conditionals (if-elif-else), Loops, Lists.
 2. Case 6 Railway Fare and Reservation Calculator Tuples, Tuple Unpacking, Relational Operators.
