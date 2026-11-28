@@ -1,4 +1,7 @@
-Name : Kondapalli Pravallika Section : 3 Roll.No : 26000596 College : NRI University
+Name : Kondapalli Pravallika 
+Section : 3 
+Roll.No : 26000596 
+College : NRI University
 
 Project Details
 
